@@ -1,0 +1,11 @@
+id,journal_text,stress_level,energy_level,time_of_day,previous_day_mood,face_emotion_hint,reflection_quality,emotional_state,predicted_state,intensity,predicted_intensity,confidence,error_type
+826,"ended up clear enough to plan, but ocean audio was nice.",4,3,morning,neutral,calm_face,clear,focused,focused,4,1,0.2481,intensity_wrong
+600,during the session helped me plan my day. later it changed felt good for a moment.,1,2,evening,calm,happy_face,clear,restless,calm,1,1,0.2543,state_wrong
+758,"by the end felt lighter, not fully though.",4,2,morning,focused,tense_face,vague,neutral,restless,5,2,0.2715,both_wrong
+560,by the end felt good for a moment.,4,2,afternoon,restless,happy_face,vague,mixed,restless,2,2,0.2726,state_wrong
+883,woke up feeling more tired than i expected. i kept thinking about emails.,2,3,afternoon,overwhelmed,tense_face,vague,overwhelmed,overwhelmed,2,4,0.2763,intensity_wrong
+609,by the end felt good for a moment.,2,3,morning,overwhelmed,missing,vague,focused,calm,5,5,0.2788,state_wrong
+793,ended up all over the place. mountain visuals made it easier to pause. then it faded again.,2,1,afternoon,neutral,missing,conflicted,restless,restless,4,3,0.279,intensity_wrong
+617,for some reason kinda calm now.,5,4,evening,focused,none,conflicted,focused,calm,2,5,0.2796,both_wrong
+740,honestly got distracted again.,2,4,evening,overwhelmed,tired_face,vague,overwhelmed,calm,2,5,0.2805,both_wrong
+642,at first helped me plan my day. later it changed mind was all over the place. ...,3,1,evening,calm,neutral_face,conflicted,neutral,restless,2,4,0.2818,both_wrong
